@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NovaTech Solutions - Bootstrap 5.3 (Bài 6)</title>
+
+  <!-- Bootstrap 5.3 CSS qua CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons qua CDN (thay thế Glyphicons) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- CSS tùy biến riêng -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top" data-bs-spy="scroll" data-bs-target="#companyNavbar" data-bs-offset="70">
+
+  <!-- Navbar thu gọn trên di động -->
+  <nav class="navbar navbar-expand-md navbar-light bg-white fixed-top border-bottom shadow-sm" id="companyNavbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="#top">
+        <i class="bi bi-briefcase-fill me-1" aria-hidden="true"></i> NovaTech
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenuCollapse" aria-controls="navMenuCollapse" aria-expanded="false" aria-label="Mở menu điều hướng">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenuCollapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-md-0">
+          <li class="nav-item"><a class="nav-link" href="#about">Giới thiệu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Dịch vụ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Dự án</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Liên hệ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Khối mở đầu (Hero) -->
+  <header class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-md-7 hero-text">
+          <span class="badge bg-primary mb-3 px-3 py-2">Giải pháp Chuyển đổi Số</span>
+          <h1>Kiến tạo nền tảng web hiện đại cho doanh nghiệp</h1>
+          <p class="lead">
+            NovaTech đồng hành cùng doanh nghiệp xây dựng hệ thống website chuẩn responsive, tốc độ cao và tối ưu trải nghiệm người dùng trên mọi thiết bị.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              <i class="bi bi-envelope-fill me-1" aria-hidden="true"></i> Nhận tư vấn miễn phí
+            </a>
+            <a href="#services" class="btn btn-secondary btn-lg">
+              Xem bảng dịch vụ
+            </a>
+          </div>
+        </div>
+        <div class="col-12 col-md-5">
+          <img src="img/anh1.jpg" alt="Đội ngũ doanh nghiệp làm việc tại văn phòng" class="img-fluid rounded hero-img">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Giới thiệu (#about) -->
+    <section id="about" class="section-block bg-white">
+      <div class="container">
+        <div class="section-heading text-center">
+          <h2>Về NovaTech Solutions</h2>
+          <p class="text-muted">Đơn vị phát triển giải pháp web và giao diện số đáng tin cậy</p>
+        </div>
+
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-md-6">
+            <h3>Sứ mệnh &amp; Giá trị cốt lõi</h3>
+            <p>
+              Chúng tôi tập trung vào chất lượng mã nguồn sạch, khả năng mở rộng linh hoạt và tính thẩm mỹ đồng bộ với nhận diện thương hiệu của từng khách hàng.
+            </p>
+            <ul class="list-unstyled feature-list">
+              <li><i class="bi bi-check-circle-fill text-primary me-2" aria-hidden="true"></i> Thiết kế mobile-first tương thích mượt mà ở mọi độ rộng màn hình.</li>
+              <li><i class="bi bi-check-circle-fill text-primary me-2" aria-hidden="true"></i> Quy trình bàn giao rõ ràng, tài liệu hướng dẫn đầy đủ.</li>
+              <li><i class="bi bi-check-circle-fill text-primary me-2" aria-hidden="true"></i> Hỗ trợ kỹ thuật và bảo trì định kỳ sau triển khai.</li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <div class="p-4 rounded border bg-light stats-box">
+              <h4 class="mb-3">Thành tựu nổi bật</h4>
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="stat-number">120+</div>
+                  <div class="stat-label">Dự án hoàn tất</div>
+                </div>
+                <div class="col-4">
+                  <div class="stat-number">98%</div>
+                  <div class="stat-label">Khách hàng hài lòng</div>
+                </div>
+                <div class="col-4">
+                  <div class="stat-number">5+</div>
+                  <div class="stat-label">Năm kinh nghiệm</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Dịch vụ (#services) -->
+    <section id="services" class="section-block bg-soft">
+      <div class="container">
+        <div class="section-heading text-center">
+          <h2>Dịch vụ &amp; Gói giải pháp</h2>
+          <p class="text-muted">Lựa chọn gói phù hợp với quy mô và mục tiêu kinh doanh</p>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table table-striped table-hover table-bordered bg-white align-middle">
+            <thead class="table-light">
+              <tr>
+                <th>Gói dịch vụ</th>
+                <th>Phạm vi triển khai</th>
+                <th>Thời gian dự kiến</th>
+                <th>Chi phí tham khảo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Starter Web</strong></td>
+                <td>Website giới thiệu doanh nghiệp (5 trang, responsive)</td>
+                <td>2 tuần</td>
+                <td>12.000.000 đ</td>
+              </tr>
+              <tr>
+                <td><strong>Business Pro</strong></td>
+                <td>Website thương hiệu + danh mục sản phẩm/dịch vụ + SEO cơ bản</td>
+                <td>4 tuần</td>
+                <td>25.000.000 đ</td>
+              </tr>
+              <tr>
+                <td><strong>Custom Enterprise</strong></td>
+                <td>Hệ thống web tùy biến theo yêu cầu, tích hợp API &amp; phân quyền</td>
+                <td>6 - 8 tuần</td>
+                <td>Liên hệ báo giá</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Dự án tiêu biểu (#projects) -->
+    <section id="projects" class="section-block bg-white">
+      <div class="container">
+        <div class="section-heading text-center">
+          <h2>Dự án tiêu biểu</h2>
+          <p class="text-muted">Một số sản phẩm đã triển khai cho đối tác</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/anh2.jpg" alt="Cổng thông tin logistics" class="card-img-top project-img">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title">Cổng thông tin LogiTrack</h3>
+                <p class="card-text text-muted flex-grow-1">Trang web tra cứu vận đơn và giới thiệu dịch vụ chuỗi cung ứng trên nền tảng responsive.</p>
+                <a href="#contact" class="btn btn-primary btn-sm align-self-start">Yêu cầu demo</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/anh3.jpg" alt="Hệ thống đặt lịch phòng khám" class="card-img-top project-img">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title">Nền tảng CarePlus</h3>
+                <p class="card-text text-muted flex-grow-1">Giao diện đặt lịch khám trực tuyến và quản lý chuyên khoa thân thiện cho người dùng di động.</p>
+                <a href="#contact" class="btn btn-primary btn-sm align-self-start">Yêu cầu demo</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 offset-sm-3 col-md-4 offset-md-0">
+            <div class="card h-100 shadow-sm">
+              <img src="img/anh4.jpg" alt="Website thương mại điện tử GreenMart" class="card-img-top project-img">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title">Website GreenMart</h3>
+                <p class="card-text text-muted flex-grow-1">Danh mục sản phẩm thực phẩm sạch tối ưu tốc độ tải và bố cục lưới đa thiết bị.</p>
+                <a href="#contact" class="btn btn-primary btn-sm align-self-start">Yêu cầu demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Liên hệ (#contact) -->
+    <section id="contact" class="section-block bg-soft">
+      <div class="container">
+        <div class="section-heading text-center">
+          <h2>Liên hệ với chúng tôi</h2>
+          <p class="text-muted">Để lại thông tin, đội ngũ tư vấn sẽ phản hồi trong vòng 24 giờ</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-5">
+            <div class="contact-info-box h-100">
+              <h3 class="h4 mb-3">Thông tin liên hệ</h3>
+              <ul class="list-unstyled contact-list">
+                <li><i class="bi bi-geo-alt-fill text-primary me-2" aria-hidden="true"></i> Tầng 8, Tòa nhà Sáng Tạo, Quận 1, TP. Hồ Chí Minh</li>
+                <li><i class="bi bi-telephone-fill text-primary me-2" aria-hidden="true"></i> (028) 3822 9900</li>
+                <li><i class="bi bi-envelope-fill text-primary me-2" aria-hidden="true"></i> contact@novatech-demo.vn</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-7">
+            <div class="contact-form-box">
+              <div id="contactSuccess" class="alert alert-success alert-dismissible fade show d-none" role="alert">
+                <strong>Đã gửi liên hệ!</strong> Cảm ơn bạn đã kết nối với NovaTech Solutions.
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Đóng"></button>
+              </div>
+
+              <form id="contactForm" novalidate>
+                <div class="mb-3">
+                  <label for="contactName" class="form-label">Họ và tên <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="contactName" placeholder="Nhập họ và tên của bạn" required>
+                </div>
+
+                <div class="mb-3">
+                  <label for="contactEmail" class="form-label">Email <span class="text-danger">*</span></label>
+                  <input type="email" class="form-control" id="contactEmail" placeholder="name@company.com" required>
+                </div>
+
+                <div class="mb-3">
+                  <label for="contactMessage" class="form-label">Nội dung cần tư vấn <span class="text-danger">*</span></label>
+                  <textarea class="form-control" id="contactMessage" rows="4" placeholder="Mô tả ngắn gọn nhu cầu website của bạn..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                  <i class="bi bi-send-fill me-1" aria-hidden="true"></i> Gửi tin nhắn
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-12 col-sm-6">
+          <p class="footer-copy">&copy; 2026 NovaTech Solutions. Bảo lưu mọi quyền.</p>
+        </div>
+        <div class="col-12 col-sm-6 text-sm-end footer-links">
+          <a href="#about">Giới thiệu</a> &middot;
+          <a href="#services">Dịch vụ</a> &middot;
+          <a href="#contact">Liên hệ</a> &middot;
+          <a href="#top">Lên đầu trang</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle (không cần jQuery) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Vanilla JS xử lý form và đóng menu mobile -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const contactForm = document.getElementById('contactForm');
+      const contactSuccess = document.getElementById('contactSuccess');
+
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!contactForm.checkValidity()) {
+          contactForm.reportValidity();
+          return;
+        }
+        contactSuccess.classList.remove('d-none');
+        contactForm.reset();
+      });
+
+      const navLinks = document.querySelectorAll('#navMenuCollapse .nav-link');
+      const navCollapse = document.getElementById('navMenuCollapse');
+      navLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (navCollapse.classList.contains('show')) {
+            bootstrap.Collapse.getOrCreateInstance(navCollapse).hide();
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
